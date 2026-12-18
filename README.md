@@ -1,4 +1,4 @@
-# Kelompok-Empat
+# Laporan Proyek UAS
 # 🏎️ Cargo Blitz V2 🏎️
 
 ## 1. Team Information
@@ -15,35 +15,13 @@
 | 2 | Mohammad Ibrahim Maulana | 2610312019 | 
 | 3 | Siraj Zahri Ayyubi | 2610312034 | 
 
-
----
----
-
 ## 2. Project Description
 
 Cargo Blitz adalah aplikasi berbasis web yang dikembangkan menggunakan Node.js, Express (^5.3.0), EJS (^7.0.2), dan express-ejs-layouts (^2.5.1). Server dijalankan pada port 3000 melalui berkas cargo-blitz-v2/server.js, sedangkan model kendaraan dan perhitungan pengiriman dipisahkan di cargo-blitz-v2/models/cargoModel.js.
 
+## 3. Algoritma Matematis
 
-## 4. Objectives
-
-This project is designed to apply the following programming concepts:
-
-- Variables
-- Data types
-- Operators
-- Conditional statements
-- Loops
-- Algorithms
-- JavaScript
-
----
-
-## 5. Input
-
-The program receives:
-
-- The user income
-- The user expense category
+Algoritma matematis pada cargo-blitz-v2/models/cargoModel.js dan cargo-blitz-v2/server.js menerapkan perhitungan aritmatika biaya operasional berbasis jarak, estimasi waktu tempuh berdasarkan kecepatan armada, konversi durasi simulasi, dan selisih pendapatan terhadap biaya (net profit). Pendekatan ini dipilih agar setiap keputusan pemilihan armada langsung berdampak terukur pada saldo kas pemain (playerBalance).
 
 ---
 
